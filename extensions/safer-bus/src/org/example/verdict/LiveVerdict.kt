@@ -520,6 +520,6 @@ private class Overlay(
     companion object {
         // A line's label in a ride's card: "אוטובוס 201", "Bus 201".
         val LINE = Regex("^(אוטובוס|Bus)\\s+(\\S+)$")
-        val worker: Handler by lazy { Handler(HandlerThread("live-verdict").apply { start() }.looper) }
+        val worker: Handler by lazy { Handler(HandlerThread("safer-bus").apply { start() }.looper) }
     }
 }

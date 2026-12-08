@@ -41,7 +41,7 @@ class Fleet(private val kav: Kav) {
     private val boards = ConcurrentHashMap<String, List<JSONObject>>()
     // A vehicle's trip ("key" of vehicles) to the departure it was matched to, and when.
     private val tied = ConcurrentHashMap<String, Pair<String, Long>>()
-    private val thread: Handler by lazy { Handler(HandlerThread("live-verdict-fleet").apply { start() }.looper) }
+    private val thread: Handler by lazy { Handler(HandlerThread("safer-bus-fleet").apply { start() }.looper) }
 
     /** true for a diesel bus or a Dan one (green V), false for another electric one (red X), null when it isn't
      *  known (yet). */
@@ -243,7 +243,7 @@ class Fleet(private val kav: Kav) {
         c.connectTimeout = 10_000
         c.readTimeout = 15_000
         // data.gov.il turns away requests without a browser's User-Agent.
-        c.setRequestProperty("User-Agent", "Mozilla/5.0 (Android) live-verdict")
+        c.setRequestProperty("User-Agent", "Mozilla/5.0 (Android) safer-bus")
         try {
             if (c.responseCode != 200) throw IllegalStateException("HTTP ${c.responseCode}")
             return c.inputStream.bufferedReader().readText()

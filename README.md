@@ -22,7 +22,7 @@ Each extension is a folder under `extensions/`: its `manifest.json` and its Kotl
 and each GitHub Release of this repository carries it. Kav reads the latest release's bundle.
 
 ```
-kavx check extensions/live-verdict       builds one extension and checks it the way Kav does
+kavx check extensions/safer-bus          builds one extension and checks it the way Kav does
 kavx bundle . --out kav-extensions.kavb  builds the bundle of all of them
 ```
 
