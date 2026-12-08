@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "name": "live-verdict",
+  "displayName": "Diesel or electric",
+  "displayNameHe": "דיזל או חשמל",
+  "version": "2.5.0",
+  "release": 20,
+  "minKav": 48,
+  "api": 5,
+  "description": "On stop boards, line pages, trip results and trip pages, beside each green real-time sign: a green V when that bus is diesel or runs for Dan, a red X when it's another electric bus, from the Ministry of Transport's vehicle register. Nothing when it can't tell which bus it is. On a line's page it also shows the plate numbers of the buses coming to the open stop.",
+  "descriptionHe": "בלוחות התחנה, בעמודי הקווים, בתוצאות החיפוש ובעמודי הנסיעה, ליד כל סימן זמן אמת ירוק: V ירוק כשהאוטובוס דיזל או של דן, X אדום כשהוא אוטובוס חשמלי אחר, לפי מאגר כלי הרכב של משרד התחבורה. בלי סימן כשאי אפשר לדעת איזה אוטובוס זה. בעמוד של קו מוצגים גם מספרי הרישוי של האוטובוסים שבדרך לתחנה הפתוחה.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.example.verdict.LiveVerdict"
+  },
+  "contributions": [
+    {
+      "id": "overlay",
+      "capability": "part.screen.overlay"
+    },
+    {
+      "id": "look",
+      "capability": "screen.capture"
+    },
+    {
+      "id": "rows",
+      "capability": "part.stop.departure"
+    },
+    {
+      "id": "routes",
+      "capability": "slot.results"
+    },
+    {
+      "id": "rides",
+      "capability": "part.trip.ride"
+    },
+    {
+      "id": "linestops",
+      "capability": "part.line.stop"
+    }
+  ],
+  "reasons": {
+    "screen.capture": {
+      "en": "Finds the green real-time signs, and reads the line numbers and minutes beside them on screen. Nothing leaves the phone."
+    },
+    "parts": {
+      "en": "Invisible markers under departure rows, ride cards and a line's stops, to tie each sign to its bus; plates under the open stop."
+    },
+    "native": {
+      "en": "Sends the plate numbers of the buses coming to the stop to data.gov.il, to read their fuel type."
+    },
+    "slot.results": {
+      "en": "An invisible marker in each route's card, to know which bus its real-time sign belongs to."
+    }
+  }
+}
