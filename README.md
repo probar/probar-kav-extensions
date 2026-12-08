@@ -11,7 +11,7 @@ extensions come in off: switch on the ones you want. They need Kav 5.2 or newer.
 
 | Extension | What it does |
 |---|---|
-| Diesel or electric (דיזל או חשמל) | Beside Kav's green real-time signs, on stop boards, line pages, trip results and trip pages: a green V when that bus is diesel or runs for Dan, a red X when it's another electric bus, and nothing when it can't tell which bus it is. On a line's page it also lists the plate numbers of the buses coming to the open stop. Each departure is matched to a live bus of its line heading to the stop; the bus's fuel comes from the Ministry of Transport's register of vehicles over 3.5 tons on data.gov.il, by plate. Only those plate numbers are sent there. It looks at Kav's screen to find the signs and reads the line numbers and minutes beside them; none of that leaves the phone. |
+| Safer bus | Some of the buses in Israel stop suddenly. This has been a source of many accidents. This extension adds a red X sign to such buses, and adds a green V sign to the safer buses. |
 
 Problems with these extensions go to this repository's issues, not to Kav.
 
