@@ -1,10 +1,10 @@
-# Kav extensions
+# Probar Kav extensions
 
 Extensions for [Kav](https://kavapp.link), the open-source transit app. Made and published by me, not by Kav.
 
-[![Add to Kav](add-to-kav.svg)](https://kavapp.link/add-source?github=probar/kav-extensions)
+[![Add to Kav](add-to-kav.svg)](https://kavapp.link/add-source?github=probar/probar-kav-extensions)
 
-To add this source by hand: in Kav open Settings, Extensions, Sources, the plus, and enter `probar/kav-extensions`. Its
+To add this source by hand: in Kav open Settings, Extensions, Sources, the plus, and enter `probar/probar-kav-extensions`. Its
 extensions come in off: switch on the ones you want. They need Kav 5.2 or newer.
 
 ## What is here
@@ -23,7 +23,7 @@ and each GitHub Release of this repository carries it. Kav reads the latest rele
 
 ```
 kavx check extensions/safer-bus          builds one extension and checks it the way Kav does
-kavx bundle . --out kav-extensions.kavb  builds the bundle of all of them
+kavx bundle . --out probar-kav-extensions.kavb  builds the bundle of all of them
 ```
 
 ### Adding an extension
@@ -35,7 +35,7 @@ table above.
 
 Raise `release` and `version` in the manifest of each extension that changed, commit, then tag and push
 (`git tag v2 && git push origin v2`). `.github/workflows/release.yml` builds the bundle and attaches it to a release
-for the tag. By hand: `kavx bundle . --out kav-extensions.kavb`, then `gh release create v2 kav-extensions.kavb`.
+for the tag. By hand: `kavx bundle . --out probar-kav-extensions.kavb`, then `gh release create v2 probar-kav-extensions.kavb`.
 
 ## License
 
