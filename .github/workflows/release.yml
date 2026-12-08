@@ -44,7 +44,7 @@ jobs:
       - name: Build the bundle
         working-directory: source
         run: |
-          node ../kav-extension-kit/bin/kavx.js bundle . --name "Probar Kav extensions" --out "$RUNNER_TEMP/${{ github.event.repository.name }}.kavb"
+          node ../kav-extension-kit/bin/kavx.js bundle . --name "Amir's extensions" --out "$RUNNER_TEMP/${{ github.event.repository.name }}.kavb"
           node ../kav-extension-kit/bin/kavx.js verify "$RUNNER_TEMP/${{ github.event.repository.name }}.kavb"
 
       - name: Release it
